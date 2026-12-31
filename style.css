@@ -109,3 +109,4 @@ dialog .ban{display:block;width:100%;height:auto;aspect-ratio:3;background:#2414
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}#sky{display:none}}
 /* tapping fast is just tapping: no double-tap zoom on phones (pinching still works) */
 html,a,button,summary,label,input,[role=button]{touch-action:manipulation}
+@media(max-width:760px){.hero .bg{object-position:84% 40%}}
